@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+}
+
+.container {
+  height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1560762484-813fc97650a0?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1074&q=80");
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: filter 0.7s;
+}
+
+h1 {
+  font-size: 60px;
+  color: white;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  letter-spacing: 0.3rem;
+  margin: 2.52rem 0;
+}
+
+.btn {
+  width: 200px;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ff4500;
+  border: none;
+  border-radius: 0.3rem;
+  padding: 10px 20px;
+}
+
+.btn:hover {
+  filter: brightness(0.8);
+  cursor: pointer;
+}
+
+.popup-container {
+  position: fixed;
+  top: 30%;
+  left: 50%;
+  height: 200px;
+  width: 400px;
+  background-image: url("https://images.unsplash.com/uploads/141103282695035fa1380/95cdfeef?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1730&q=80");
+  background-size: cover;
+  background-repeat: no-repeat;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  color: #8a2be2;
+  transform: translateX(-50%);
+  opacity: 1;
+  transition: all 0.7s;
+}
+
+.popup-container h4 {
+  font-size: 30px;
+  font-family: sans-serif;
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.fa-xmark {
+  color: #121212;
+}
+
+.fa-xmark:hover {
+  color: #ff4500;
+}
+
+label {
+  font-family: sans-serif;
+}
+
+#Email {
+  font-family: sans-serif;
+  margin: 10px 0;
+  padding: 10px;
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+.popup-btn {
+  padding: 10px;
+  font-size: 1.5rem;
+  background-color: #ff4500;
+}
+
+.container.active {
+  filter: blur(5px) brightness(0.7);
+}
+
+.popup-container.active {
+  visibility: hidden;
+  opacity: 0;
+  top: 10%;
+}
